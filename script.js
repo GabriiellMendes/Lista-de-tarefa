@@ -2,7 +2,7 @@ var input = document.getElementById("taskInput");
 var btn = document.getElementById("addTaskBtn");
 var lista = document.getElementById("taskList");
 
-var tasks = JSON.parse(localStorage.getItem("tasks")) || ["Estudar HTML", "Aprender JavaScript"];
+var tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 
 function atualizarLista() {
     lista.innerHTML = "";
